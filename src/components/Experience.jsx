@@ -7,7 +7,7 @@ export default function Experience() {
       <div className="mx-auto max-w-7xl">
         <Reveal>
           <p className="font-mono text-xs uppercase tracking-[0.2em] text-blue mb-3">
-            §02 — Career
+            §03 — Career
           </p>
           <h2 className="font-serif text-3xl sm:text-4xl text-ink">Record of roles</h2>
         </Reveal>

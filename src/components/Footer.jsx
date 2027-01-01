@@ -1,4 +1,4 @@
-import { GitlabIcon, LinkedinIcon } from "./BrandIcons"
+import { GithubIcon, GitlabIcon, LinkedinIcon } from "./BrandIcons"
 import { profile } from "../data/content"
 
 export default function Footer() {
@@ -9,6 +9,15 @@ export default function Footer() {
           © {new Date().getFullYear()} {profile.name}
         </div>
         <div className="flex items-center gap-5">
+          <a
+            href={profile.github}
+            target="_blank"
+            rel="noreferrer"
+            className="text-ink-2 hover:text-blue transition-colors"
+            aria-label="GitHub"
+          >
+            <GithubIcon size={18} />
+          </a>
           <a
             href={profile.gitlab}
             target="_blank"

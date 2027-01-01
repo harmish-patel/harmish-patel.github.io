@@ -8,7 +8,7 @@ export default function Education() {
       <div className="mx-auto max-w-7xl">
         <Reveal>
           <p className="font-mono text-xs uppercase tracking-[0.2em] text-blue mb-3">
-            §04 — Education
+            §05 — Education
           </p>
           <div className="mt-8 grid gap-px sm:grid-cols-2 bg-line border border-line">
             {education.map((ed, i) => {

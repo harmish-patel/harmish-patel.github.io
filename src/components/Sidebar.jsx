@@ -1,9 +1,10 @@
-import { GitlabIcon, LinkedinIcon } from "./BrandIcons"
+import { GithubIcon, GitlabIcon, LinkedinIcon } from "./BrandIcons"
 import { profile } from "../data/content"
 import profilePhoto from "../assets/profile.webp"
 
 const LINKS = [
   { href: "#highlights", label: "Highlights" },
+  { href: "#projects", label: "Projects" },
   { href: "#experience", label: "Experience" },
   { href: "#software", label: "Software" },
   { href: "#education", label: "Education" },
@@ -34,6 +35,15 @@ export default function Sidebar() {
       </div>
 
       <div className="mt-8 md:mt-0 flex items-center gap-4">
+        <a
+          href={profile.github}
+          target="_blank"
+          rel="noreferrer"
+          className="text-ink-2 hover:text-blue transition-colors"
+          aria-label="GitHub"
+        >
+          <GithubIcon size={18} />
+        </a>
         <a
           href={profile.gitlab}
           target="_blank"

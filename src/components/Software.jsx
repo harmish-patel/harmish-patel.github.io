@@ -9,7 +9,7 @@ export default function Software() {
       <div className="mx-auto max-w-7xl">
         <Reveal>
           <p className="font-mono text-xs uppercase tracking-[0.2em] text-blue mb-3">
-            §03 — Software shipped
+            §04 — Software shipped
           </p>
           <h2 className="font-serif text-3xl sm:text-4xl text-ink max-w-2xl">
             Products, platforms, and open source

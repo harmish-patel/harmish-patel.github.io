@@ -4,6 +4,7 @@ export const profile = {
   tagline:
     "15+ years directing and scaling enterprise mobile ecosystems — from Android Open Source Project contributions to billing platforms handling multi-million dollar transactions.",
   linkedin: "https://linkedin.com/in/harmish-patel",
+  github: "https://github.com/harmish-patel",
   gitlab: "https://gitlab.com/harmish-gitlab",
 }
 
@@ -44,6 +45,42 @@ export const highlights = [
       "Xerox Workplace won Keypoint Intelligence's BLI Smart Workplace Solutions Line of the Year award in 2016, 2017, 2019, and 2020, serving Fortune 500 enterprises, government agencies, and healthcare institutions worldwide.",
     tag: "Keypoint Intelligence / BLI",
     link: null,
+  },
+]
+
+export const projects = [
+  {
+    id: "als-ally",
+    name: "ALS Ally",
+    tag: "React Native · GraphQL · AWS · AI agents",
+    description: [
+      "A daily journal for people living with ALS and the people who care for them. Medicines, care routines, appointments and notes, all in one place.",
+      "One codebase builds two versions: a local one that keeps everything on the phone, and a cloud one with five backend services built to run on AWS. Most of it is built by a team of six AI agents that I set up and direct, with code reviews and QA checks built into the process.",
+    ],
+    metrics: [
+      { value: "6", label: "AI agents" },
+      { value: "130+", label: "Tickets" },
+      { value: "5", label: "Backend services" },
+      { value: "2,000+", label: "Automated tests" },
+    ],
+    links: [
+      { label: "Read how it's built", href: "https://alsally.harmishpatel.com/technical.html" },
+      { label: "Visit the site", href: "https://alsally.harmishpatel.com/" },
+    ],
+    alt: "ALS Ally's Today screen, with the week, the day's medicines and their times. The data is made up.",
+  },
+  {
+    id: "dayhelper",
+    name: "DayHelper",
+    tag: "React Native · Expo · SQLite",
+    description: [
+      "Grew out of ALS Ally, as a simpler journal for anyone: medicines, appointments and tasks, day by day. Everything stays on the phone, with no account and no server.",
+    ],
+    metrics: [],
+    links: [
+      { label: "View on App Store", href: "https://apps.apple.com/us/app/dayhelper/id6851370242" },
+      { label: "See the code on GitHub", href: "https://github.com/harmish-patel/dayhelper" },
+    ],
   },
 ]
 
