@@ -2,10 +2,11 @@ import { ArrowUpRight } from "lucide-react"
 import Reveal from "./Reveal"
 import { projects } from "../data/content"
 import alsAlly from "../assets/als-ally.jpg"
+import alsAllyIcon from "../assets/als-ally-icon.png"
 import dayHelperIcon from "../assets/dayhelper-icon.png"
 
 const SCREENS = { "als-ally": alsAlly }
-const ICONS = { dayhelper: dayHelperIcon }
+const ICONS = { "als-ally": alsAllyIcon, dayhelper: dayHelperIcon }
 
 export default function Projects() {
   return (
